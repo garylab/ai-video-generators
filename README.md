@@ -45,3 +45,4 @@ A curated collection of AI video generation tools, frameworks, and workflows —
 
 ## 6 Talking-head / Avatar
 - [Talkinghead.pt](https://talkinghead.pt) - AI talking-head / avatar videos with lip-sync and European-Portuguese voice and voice cloning.
+- [SpokesX](https://www.spokesx.com) - AI spokesperson talking-head and prompt-based marketing video workspace with brand workspaces, reusable AIGC actors, upfront credit quotes, and [8 free browser video planning tools](https://www.spokesx.com/tools).
