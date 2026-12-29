@@ -30,6 +30,7 @@ A curated collection of AI video generation tools, frameworks, and workflows —
 5. [Pika](https://pika.art/)
 6. [Podframes](https://github.com/Jellypod-Inc/podframes): open-source studio and CLI for generating two-host AI podcast videos.
 7. [Pixwit](https://pixwit.ai/) — AI photo-to-video / meme dance effects
+8. [LobbyClip](https://www.lobbyclip.com/) — Combines two photos of friends, couples or pets into hotel-lobby duo videos; free layout previews and paid MP4 generation.
 
 
 
